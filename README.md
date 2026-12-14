@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @subarumuroi
-- 👀 I’m interested in ML for scientific purposes
-- 🌱 I’m currently learning Synthetic Biology
-- 💞️ I’m looking to collaborate on projects related to climate & sustainability 
+-  Hi, I’m @subarumuroi
+-  I’m interested in ML for scientific purposes
+-  I’m currently learning Robotics
+-  I’m looking to collaborate on projects related to climate & sustainability 
 
 
 <!---
